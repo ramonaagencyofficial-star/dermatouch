@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#087f78">
+<title>Ramona × Dermatouch | Creator Partnership Proposal</title>
+<style>
+:root{
+ --ink:#101918;--muted:#657572;--teal:#087f78;--teal2:#13a69a;
+ --mint:#e7f4ef;--pale:#f4faf7;--white:#fff;--line:#dce9e4;
+ --dark:#082e2c;--lime:#c8e7d8;--shadow:0 18px 55px rgba(8,46,44,.10);
+}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:#f7faf8;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.55}
+a{color:inherit}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:13px clamp(18px,5vw,72px)}
+.brand{font-size:13px;font-weight:850;letter-spacing:.16em}.brand span{color:var(--teal)}
+.nav small{font-size:11px;color:var(--muted);letter-spacing:.12em;text-transform:uppercase}
+.nav a{font-size:12px;text-decoration:none;font-weight:700;color:var(--teal)}
+.wrap{max-width:1120px;margin:auto;padding:0 clamp(18px,5vw,64px)}
+.hero{background:linear-gradient(125deg,#062f2d 0%,#087f78 62%,#62b8a3 100%);color:white;position:relative;overflow:hidden;padding:90px 0 78px}
+.hero:after{content:"D";position:absolute;right:7%;top:-120px;font-size:560px;font-weight:900;line-height:1;color:rgba(255,255,255,.045);pointer-events:none}
+.eyebrow{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:#bce9d8}
+.hero h1{font-size:clamp(46px,8vw,92px);line-height:.98;letter-spacing:-.065em;max-width:850px;margin:25px 0 22px}
+.hero h1 em{font-style:normal;color:#c8ead9}
+.hero p{max-width:620px;font-size:18px;color:#e0f1eb}
+.hero-meta{display:flex;gap:12px;flex-wrap:wrap;margin-top:38px}
+.pill{border:1px solid rgba(255,255,255,.35);border-radius:100px;padding:9px 14px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.hero-foot{margin-top:68px;display:flex;justify-content:space-between;gap:20px;align-items:end;color:#c6e6dc;font-size:12px}
+section{padding:82px 0;border-bottom:1px solid var(--line)}
+.kicker{color:var(--teal);font-size:11px;font-weight:850;letter-spacing:.2em;text-transform:uppercase}
+h2{font-size:clamp(32px,5vw,54px);letter-spacing:-.045em;line-height:1.05;margin:13px 0 18px}
+.lead{font-size:17px;color:var(--muted);max-width:720px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.card{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;box-shadow:0 5px 20px rgba(8,46,44,.035)}
+.card .num{font-size:12px;color:var(--teal);font-weight:850;letter-spacing:.12em}
+.card h3{font-size:19px;margin:12px 0 8px;letter-spacing:-.02em}
+.card p{font-size:14px;color:var(--muted);margin:0}
+.note{background:var(--mint);border-left:4px solid var(--teal);padding:18px 22px;border-radius:0 12px 12px 0;margin-top:25px;color:#24433e}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:35px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:white}
+.step{padding:24px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);min-height:185px}
+.step:nth-child(3n){border-right:0}.step:nth-child(n+4){border-bottom:0}
+.step b{display:block;color:var(--teal);font-size:11px;letter-spacing:.15em;margin-bottom:13px}
+.step h3{margin:0 0 8px;font-size:18px}.step p{margin:0;color:var(--muted);font-size:13px}
+.approval{margin-top:24px;background:var(--dark);color:white;padding:22px 25px;border-radius:16px}
+.approval strong{color:#bde9d8}
+.languages{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:32px}
+.lang{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;position:relative;overflow:hidden}
+.lang:after{content:"";position:absolute;width:100px;height:100px;border-radius:50%;background:var(--mint);right:-32px;top:-36px}
+.lang small{position:relative;z-index:1;color:var(--teal);font-weight:850;letter-spacing:.16em;text-transform:uppercase}
+.native{position:relative;z-index:1;font-size:clamp(23px,3vw,32px);font-weight:750;margin:16px 0 6px;line-height:1.4}
+.translation{position:relative;z-index:1;color:var(--muted);font-size:13px}
+.concept-caption{font-size:12px;color:var(--muted);margin-top:15px}
+.platforms{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:32px}
+.platform{border-radius:20px;padding:27px;background:var(--dark);color:white}
+.platform:nth-child(2){background:#e6f3ee;color:var(--ink)}
+.platform h3{font-size:24px;margin:10px 0}.platform ul{padding-left:19px;margin-bottom:0}
+.platform li{margin:8px 0;font-size:14px;color:inherit;opacity:.88}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:32px}
+.phase{background:white;border:1px solid var(--line);border-radius:15px;padding:18px}
+.phase span{color:var(--teal);font-size:11px;font-weight:850;letter-spacing:.13em}
+.phase h3{font-size:17px;margin:9px 0 5px}.phase p{font-size:13px;color:var(--muted);margin:0}
+.scope{background:var(--mint);border-radius:22px;padding:30px;margin-top:32px}
+.scope-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.scope h3{margin:0 0 8px}.scope p,.scope li{font-size:14px;color:#49625c}
+.scope ul{padding-left:18px;margin:8px 0}
+.footer{background:#062f2d;color:white;padding:70px 0}
+.footer h2{max-width:760px}.footer p{color:#c6e6dc;max-width:650px}
+.cta{display:inline-block;margin-top:20px;background:#c8e7d8;color:#073c38;padding:14px 22px;border-radius:100px;text-decoration:none;font-size:13px;font-weight:850}
+.contact{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:58px;padding-top:22px;border-top:1px solid rgba(255,255,255,.22);font-size:12px;color:#c6e6dc}
+.disclaimer{font-size:11px;color:#b5d4ca;margin-top:24px}
+@media(max-width:760px){
+ .grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}
+ .step:nth-child(3n){border-right:1px solid var(--line)}.step:nth-child(2n){border-right:0}
+ .step:nth-child(n+4){border-bottom:1px solid var(--line)}.step:nth-child(n+5){border-bottom:0}
+ .languages,.platforms,.scope-grid{grid-template-columns:1fr}.timeline{grid-template-columns:1fr 1fr}
+ .hero{padding:68px 0 52px}.hero-foot{margin-top:45px}
+}
+@media(max-width:430px){.steps,.timeline{grid-template-columns:1fr}.step{border-right:0!important;border-bottom:1px solid var(--line)!important}.step:last-child{border-bottom:0!important}.nav small{display:none}}
+</style>
+</head>
+<body>
+<nav class="nav">
+ <div class="brand">RAMONA <span>×</span> DERMATOUCH</div>
+ <small>Creator partnership proposal</small>
+ <a href="#partnership">EXPLORE THE APPROACH ↓</a>
+</nav>
+
+<header class="hero">
+ <div class="wrap">
+  <div class="eyebrow">A tailored partnership proposal · December 2026</div>
+  <h1>Science behind the beauty.<br><em>Stories behind the skin.</em></h1>
+  <p>A creator partnership approach built around Dermatouch's science-led philosophy, regional understanding and the people who make skincare conversations meaningful.</p>
+  <div class="hero-meta">
+   <span class="pill">Instagram + YouTube</span><span class="pill">South India focus</span><span class="pill">End-to-end campaign management</span>
+  </div>
+  <div class="hero-foot"><span>PREPARED BY RAMONA<br>Make your own moment.</span><span>SCIENCE BEHIND THE BEAUTY<br>#FAIRTOFLAWLESS</span></div>
+ </div>
+</header>
+
+<main>
+<section id="partnership">
+ <div class="wrap">
+  <div class="kicker">01 / The opportunity</div>
+  <h2>Regional relevance.<br>Science-led storytelling.</h2>
+  <p class="lead">Dermatouch's belief in science-backed skincare and the shift from <b>#FairToFlawless</b> gives creators a meaningful story to communicate: skin health, confidence and informed routines, irrespective of complexion.</p>
+  <div class="grid">
+   <article class="card"><div class="num">01 — CULTURE</div><h3>Speak naturally</h3><p>Work with creators who understand the language, humour, habits and everyday context of the audiences they reach.</p></article>
+   <article class="card"><div class="num">02 — CREDIBILITY</div><h3>Make the science relatable</h3><p>Translate product ingredients, usage and approved benefits into clear, responsible creator-led explanations.</p></article>
+   <article class="card"><div class="num">03 — CONSISTENCY</div><h3>Build beyond one post</h3><p>Coordinate a coherent creator programme across Instagram and YouTube, then learn from performance to improve the next wave.</p></article>
+  </div>
+  <div class="note"><b>Our starting principle:</b> no pre-selected, one-size-fits-all creator list. Every shortlist should follow Dermatouch's brief, audience, platform priorities, campaign objective and budget.</div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="kicker">02 / A tailored process</div>
+  <h2>From the first brief<br>to the final report.</h2>
+  <p class="lead">Ramona can manage the complete workflow, with clear review and approval points so the brand stays in control of creator selection, commercials and content.</p>
+  <div class="steps">
+   <div class="step"><b>01 · DISCOVER</b><h3>Understand the brief</h3><p>Objectives, audience, products, regions, languages, platforms, timeline, deliverables and budget.</p></div>
+   <div class="step"><b>02 · STRATEGISE</b><h3>Shape the campaign</h3><p>Recommend a campaign route, creator mix, content formats, messaging and measurement approach.</p></div>
+   <div class="step"><b>03 · DISCOVER CREATORS</b><h3>Build the shortlist</h3><p>Research creators by audience fit, language, location, niche, content quality and platform suitability.</p></div>
+   <div class="step"><b>04 · APPROVE</b><h3>Present options</h3><p>Share profiles, rationale, public audience data and estimated commercials for Dermatouch's review.</p></div>
+   <div class="step"><b>05 · ACTIVATE</b><h3>Coordinate partnerships</h3><p>Handle outreach, availability, negotiations, timelines, onboarding and product coordination.</p></div>
+   <div class="step"><b>06 · DELIVER</b><h3>Manage content</h3><p>Share creator briefs, coordinate drafts, consolidate feedback and track approved publishing schedules.</p></div>
+  </div>
+  <div class="approval"><strong>Brand approval stays central.</strong><br>Creators, commercials, campaign scope and content direction are shared for approval before commitments are confirmed.</div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="kicker">03 / Regional creative thinking</div>
+  <h2>One belief. Many voices.</h2>
+  <p class="lead">A possible creative platform inspired by Dermatouch's #FairToFlawless philosophy: talk about healthy, cared-for skin without making fairness the measure of beauty.</p>
+  <div class="languages">
+   <div class="lang"><small>Kannada · Karnataka</small><div class="native">ಬಣ್ಣವಲ್ಲ, ಆರೋಗ್ಯವೇ ಸೌಂದರ್ಯ.</div><div class="translation">Beauty is not about colour; it is about skin health.</div></div>
+   <div class="lang"><small>Tamil · Tamil Nadu</small><div class="native">நிறமல்ல, சரும நலமே அழகு.</div><div class="translation">Beauty is not about complexion; it is about skin health.</div></div>
+   <div class="lang"><small>Malayalam · Kerala</small><div class="native">നിറമല്ല, ചർമ്മത്തിന്റെ ആരോഗ്യമാണ് സൗന്ദര്യം.</div><div class="translation">Beauty is not about colour; it is about skin health.</div></div>
+   <div class="lang"><small>Telugu · Telangana & Andhra Pradesh</small><div class="native">రంగు కాదు, చర్మ ఆరోగ్యమే అందం.</div><div class="translation">Beauty is not about complexion; it is about skin health.</div></div>
+  </div>
+  <p class="concept-caption">Illustrative copy directions only. Final phrasing, dialect, cultural nuance and product claims would be reviewed with native-language creators and Dermatouch before publication.</p>
+  <div class="grid">
+   <article class="card"><div class="num">CREATOR STORY 01</div><h3>Myth, meet the facts</h3><p>A creator unpacks one common skincare misconception and explains a simple, science-led takeaway using brand-approved information.</p></article>
+   <article class="card"><div class="num">CREATOR STORY 02</div><h3>My everyday skin routine</h3><p>A realistic routine shaped around a creator's skin needs, climate and schedule, with clear product usage and no exaggerated promises.</p></article>
+   <article class="card"><div class="num">CREATOR STORY 03</div><h3>Ingredient, in my language</h3><p>A short, accessible explanation of a featured active or formulation, delivered in the language the creator's community uses every day.</p></article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="kicker">04 / Platform approach</div>
+  <h2>Designed for how people watch.</h2>
+  <div class="platforms">
+   <div class="platform"><div class="eyebrow">INSTAGRAM</div><h3>Discover & engage</h3><ul><li>Reels with strong regional hooks</li><li>Stories for routine context, Q&A and reminders</li><li>Creator-led product demonstrations</li><li>Clear calls to action where appropriate</li></ul></div>
+   <div class="platform"><div class="kicker">YOUTUBE</div><h3>Explain & build trust</h3><ul><li>YouTube Shorts for quick education</li><li>Integrated mentions in relevant routines or vlogs</li><li>Dedicated product experiences when suitable</li><li>Longer explanations for considered topics</li></ul></div>
+  </div>
+  <p class="concept-caption">The final platform mix and deliverables would be selected against the campaign objective, creator fit and approved budget—not assumed in advance.</p>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="kicker">05 / Flexible pilot roadmap</div>
+  <h2>A focused first campaign.<br>A foundation to build on.</h2>
+  <p class="lead">A proposed four-week workflow. The scale, number of creators and content volume would be finalised after the discovery conversation.</p>
+  <div class="timeline">
+   <div class="phase"><span>WEEK 01</span><h3>Brief & strategy</h3><p>Align on objectives, products, audience, regions, budget and success measures.</p></div>
+   <div class="phase"><span>WEEK 02</span><h3>Shortlist & approval</h3><p>Research creator options, present recommendations and confirm selected partners.</p></div>
+   <div class="phase"><span>WEEK 03</span><h3>Brief & production</h3><p>Onboard creators, coordinate products, briefs, drafts and feedback.</p></div>
+   <div class="phase"><span>WEEK 04</span><h3>Publish & learn</h3><p>Track live content, consolidate performance and share next-step recommendations.</p></div>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="kicker">06 / Scope & accountability</div>
+  <h2>Clear ownership.<br>No budget guesswork.</h2>
+  <div class="scope">
+   <div class="scope-grid">
+    <div><h3>Ramona can manage</h3><ul><li>Campaign planning and creative direction</li><li>Creator research and shortlisting</li><li>Outreach and commercial coordination</li><li>Creator briefs and content follow-ups</li><li>Publishing coordination and reporting</li></ul></div>
+    <div><h3>Aligned with Dermatouch</h3><ul><li>Campaign objective and product priorities</li><li>Target regions, languages and audience</li><li>Budget and creator approval</li><li>Product claims and content compliance</li><li>Final content and publishing approval</li></ul></div>
+   </div>
+  </div>
+  <div class="note"><b>Commercial transparency:</b> creator fees, product/shipping costs, paid media and Ramona's management fee would be itemised and agreed before activation. No creator is committed and no spend is incurred without approval.</div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="kicker">07 / Measurement</div>
+  <h2>Learn what moves the audience.</h2>
+  <p class="lead">Reporting can be tailored to Dermatouch's objective and the metrics available from each creator and platform.</p>
+  <div class="grid">
+   <article class="card"><div class="num">AWARENESS</div><h3>Reach & views</h3><p>Views, reach, impressions and video retention where available.</p></article>
+   <article class="card"><div class="num">ENGAGEMENT</div><h3>Audience response</h3><p>Likes, comments, shares, saves, story interactions and qualitative feedback.</p></article>
+   <article class="card"><div class="num">ACTION</div><h3>Traffic & outcomes</h3><p>Link clicks, tracked visits, code usage or conversions where tracking is configured.</p></article>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="footer" id="partnership">
+ <div class="wrap">
+  <div class="eyebrow">A potential long-term creator partner</div>
+  <h2>Let's build skincare conversations that feel local, credible and worth listening to.</h2>
+  <p>We'd welcome a conversation to understand Dermatouch's current priorities, creator requirements and budget—and then shape a focused proposal around them.</p>
+  <a class="cta" href="mailto:ramonagencyofficial@gmail.com?subject=Ramona%20%26%20Dermatouch%20Partnership">START A CONVERSATION ↗</a>
+  <div class="contact"><div><b>RAMONA</b><br>Make your own moment.</div><div>ramonagencyofficial@gmail.com<br>+91 83830 60184</div><div>Prepared for Dermatouch<br>December 2026</div></div>
+  <div class="disclaimer">Independent partnership proposal by Ramona. This document is a proposed approach, not an existing Dermatouch campaign or confirmed partnership. Campaign concepts, language lines and deliverables are illustrative and subject to brand review, native-language review, final brief and budget.</div>
+ </div>
+</footer>
+</body>
+</html>
